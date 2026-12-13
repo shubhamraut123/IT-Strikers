@@ -1,6 +1,0 @@
-{
-  "appId": "com.itstrikers.matchpay",
-  "appName": "IT Strikers",
-  "webDir": "www",
-  "server": { "androidScheme": "https" }
-}
